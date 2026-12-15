@@ -21,7 +21,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.3.5",
+    "astro": "^7.4.7",
     "concaveman": "^2.0.0",
     "maplibre-gl": "^6.11.2"
   },
