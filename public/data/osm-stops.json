@@ -1283,8 +1283,8 @@
   {
     "id": "osm-348424320",
     "name": "Alte Ziegelei",
-    "lat": 48.7321201,
-    "lon": 8.1671484,
+    "lat": 48.7321297,
+    "lon": 8.1671074,
     "type": "bus"
   },
   {
@@ -1892,8 +1892,8 @@
   {
     "id": "osm-26980686",
     "name": "Am Bachkanal",
-    "lat": 49.0638374,
-    "lon": 8.3731653,
+    "lat": 49.0638656,
+    "lon": 8.3730464,
     "type": "bus"
   },
   {
@@ -4790,8 +4790,8 @@
   {
     "id": "osm-2552169996",
     "name": "Baden-Baden Hindenburgplatz/Stadtbibliothek",
-    "lat": 48.7639505,
-    "lon": 8.2368198,
+    "lat": 48.7639257,
+    "lon": 8.236833,
     "type": "bus"
   },
   {
@@ -4993,8 +4993,8 @@
   {
     "id": "osm-8418888582",
     "name": "Baden-Baden Oskar-Schlemmer-Platz",
-    "lat": 48.7538939,
-    "lon": 8.2340021,
+    "lat": 48.7538823,
+    "lon": 8.234003,
     "type": "bus"
   },
   {
@@ -6029,8 +6029,8 @@
   {
     "id": "osm-2094833686",
     "name": "Behr",
-    "lat": 48.9597292,
-    "lon": 8.8587261,
+    "lat": 48.9595117,
+    "lon": 8.8584378,
     "type": "bus"
   },
   {
@@ -7105,13 +7105,6 @@
     "type": "bus"
   },
   {
-    "id": "osm-9700590153",
-    "name": "Bieselsberg Frieden-/Turnstraße",
-    "lat": 48.8024667,
-    "lon": 8.7062657,
-    "type": "bus"
-  },
-  {
     "id": "osm-9700590154",
     "name": "Bieselsberg Frieden-/Turnstraße",
     "lat": 48.8028781,
@@ -7130,6 +7123,20 @@
     "name": "Bieselsberg Mühl-/Turnstraße",
     "lat": 48.8049411,
     "lon": 8.7052535,
+    "type": "bus"
+  },
+  {
+    "id": "osm-9700590153",
+    "name": "Bieselsberg, Bürgerhaus",
+    "lat": 48.8024667,
+    "lon": 8.7062657,
+    "type": "bus"
+  },
+  {
+    "id": "osm-14495413647",
+    "name": "Bieselsberg, Mühlstraße",
+    "lat": 48.8051501,
+    "lon": 8.7049911,
     "type": "bus"
   },
   {
@@ -7282,8 +7289,8 @@
   {
     "id": "osm-33238402",
     "name": "Birkenbuckel",
-    "lat": 48.7518018,
-    "lon": 8.2362872,
+    "lat": 48.7517697,
+    "lon": 8.236273,
     "type": "bus"
   },
   {
@@ -7700,13 +7707,6 @@
     "type": "bus"
   },
   {
-    "id": "osm-3219421511",
-    "name": "Blankenloch Nord",
-    "lat": 49.0732644,
-    "lon": 8.4677129,
-    "type": "tram"
-  },
-  {
     "id": "osm-12779767639",
     "name": "Blankenloch Rathaus",
     "lat": 49.0667955,
@@ -7733,13 +7733,6 @@
     "lat": 49.0804582,
     "lon": 8.4600493,
     "type": "bus"
-  },
-  {
-    "id": "osm-3112467812",
-    "name": "Blankenloch Süd",
-    "lat": 49.0574077,
-    "lon": 8.4670791,
-    "type": "tram"
   },
   {
     "id": "osm-428141638",
@@ -7882,6 +7875,13 @@
     "type": "bus"
   },
   {
+    "id": "osm-11627655970",
+    "name": "Böchingen, Dorfplatz",
+    "lat": 49.2372532,
+    "lon": 8.0911829,
+    "type": "bus"
+  },
+  {
     "id": "osm-2109925196",
     "name": "Böchingen, Gartenstraße",
     "lat": 49.2378548,
@@ -7921,13 +7921,6 @@
     "name": "Böchingen, Weinstube Übel",
     "lat": 49.2372366,
     "lon": 8.0882646,
-    "type": "bus"
-  },
-  {
-    "id": "osm-11627655970",
-    "name": "Böchingen,Dorfplatz",
-    "lat": 49.2372532,
-    "lon": 8.0911829,
     "type": "bus"
   },
   {
@@ -13244,6 +13237,13 @@
     "type": "bus"
   },
   {
+    "id": "osm-14495413637",
+    "name": "Dennjächt, Adler",
+    "lat": 48.8140583,
+    "lon": 8.7182516,
+    "type": "bus"
+  },
+  {
     "id": "osm-3187760203",
     "name": "Départ du Petit Train Touristique",
     "lat": 48.5819966,
@@ -14681,8 +14681,8 @@
   {
     "id": "osm-379046415",
     "name": "Dürrmenz Enzbrücke/Lamm",
-    "lat": 48.9406366,
-    "lon": 8.8439489,
+    "lat": 48.9409169,
+    "lon": 8.8439811,
     "type": "bus"
   },
   {
@@ -14849,8 +14849,8 @@
   {
     "id": "osm-3016662817",
     "name": "Ebertstraße",
-    "lat": 48.9945334,
-    "lon": 8.3952742,
+    "lat": 48.9945377,
+    "lon": 8.3952099,
     "type": "tram"
   },
   {
@@ -17341,8 +17341,8 @@
   {
     "id": "osm-3991011227",
     "name": "Ettlingen Bunsenstraße",
-    "lat": 48.9476643,
-    "lon": 8.3906981,
+    "lat": 48.947644,
+    "lon": 8.3908839,
     "type": "bus"
   },
   {
@@ -17390,8 +17390,8 @@
   {
     "id": "osm-3197265194",
     "name": "Ettlingen Einsteinstraße",
-    "lat": 48.9412461,
-    "lon": 8.3801377,
+    "lat": 48.9412359,
+    "lon": 8.3800542,
     "type": "bus"
   },
   {
@@ -17404,8 +17404,8 @@
   {
     "id": "osm-3991093478",
     "name": "Ettlingen Einsteinstraße",
-    "lat": 48.9411788,
-    "lon": 8.3804849,
+    "lat": 48.9411858,
+    "lon": 8.3805169,
     "type": "bus"
   },
   {
@@ -18291,6 +18291,13 @@
     "type": "bus"
   },
   {
+    "id": "osm-14518463574",
+    "name": "Europaplatz (Wende)",
+    "lat": 49.0101943,
+    "lon": 8.3883347,
+    "type": "tram"
+  },
+  {
     "id": "osm-2608095185",
     "name": "Eußerthal, Abzw. Siebeldinger Hütte",
     "lat": 49.2613498,
@@ -18433,8 +18440,8 @@
   {
     "id": "osm-25675382",
     "name": "Eva-Maria-Buch-Straße",
-    "lat": 48.9857451,
-    "lon": 8.3680092,
+    "lat": 48.9857388,
+    "lon": 8.3680046,
     "type": "bus"
   },
   {
@@ -19845,6 +19852,13 @@
     "type": "bus"
   },
   {
+    "id": "osm-1590483529",
+    "name": "Friedhof",
+    "lat": 48.9561859,
+    "lon": 8.708503,
+    "type": "bus"
+  },
+  {
     "id": "osm-1635238817",
     "name": "Friedhof",
     "lat": 48.857421,
@@ -20080,6 +20094,20 @@
     "name": "Fritz-Erler-Schule Süd",
     "lat": 48.8906722,
     "lon": 8.6789021,
+    "type": "bus"
+  },
+  {
+    "id": "osm-14492724382",
+    "name": "Fritz-Minhardt-Straße",
+    "lat": 48.8373043,
+    "lon": 8.2550434,
+    "type": "bus"
+  },
+  {
+    "id": "osm-14492724383",
+    "name": "Fritz-Minhardt-Straße",
+    "lat": 48.8367208,
+    "lon": 8.2553136,
     "type": "bus"
   },
   {
@@ -21931,6 +21959,13 @@
     "type": "bus"
   },
   {
+    "id": "osm-1590483513",
+    "name": "Göbrichen Friedhof",
+    "lat": 48.9563702,
+    "lon": 8.7091102,
+    "type": "bus"
+  },
+  {
     "id": "osm-313815955",
     "name": "Gochsheim",
     "lat": 49.10953,
@@ -22108,8 +22143,8 @@
   {
     "id": "osm-1475018443",
     "name": "Goethestraße",
-    "lat": 48.9481121,
-    "lon": 8.8389646,
+    "lat": 48.9481252,
+    "lon": 8.8389473,
     "type": "bus"
   },
   {
@@ -22241,8 +22276,8 @@
   {
     "id": "osm-991639427",
     "name": "Gommersheim, Friedhof",
-    "lat": 49.2891966,
-    "lon": 8.265136,
+    "lat": 49.289209,
+    "lon": 8.265073,
     "type": "bus"
   },
   {
@@ -22675,7 +22710,7 @@
   {
     "id": "osm-269113007",
     "name": "Greschbachstraße",
-    "lat": 49.0297198,
+    "lat": 49.0297233,
     "lon": 8.4731069,
     "type": "bus"
   },
@@ -22689,8 +22724,8 @@
   {
     "id": "osm-4014739646",
     "name": "Greschbachstraße",
-    "lat": 49.0297685,
-    "lon": 8.473138,
+    "lat": 49.0296999,
+    "lon": 8.4734598,
     "type": "bus"
   },
   {
@@ -23431,8 +23466,8 @@
   {
     "id": "osm-295386968",
     "name": "Gymnasium",
-    "lat": 48.9463194,
-    "lon": 8.8377526,
+    "lat": 48.9463159,
+    "lon": 8.8377522,
     "type": "bus"
   },
   {
@@ -24105,6 +24140,13 @@
     "name": "Hans-Thoma-Straße",
     "lat": 48.7489501,
     "lon": 8.2409376,
+    "type": "bus"
+  },
+  {
+    "id": "osm-14533050805",
+    "name": "Hans-Thoma-Straße",
+    "lat": 48.7591809,
+    "lon": 8.1600876,
     "type": "bus"
   },
   {
@@ -25970,13 +26012,6 @@
     "type": "bus"
   },
   {
-    "id": "osm-7038799658",
-    "name": "Herrenberg ZOB Bstg. D",
-    "lat": 48.5940397,
-    "lon": 8.8639198,
-    "type": "bus"
-  },
-  {
     "id": "osm-9667775274",
     "name": "Herrenberg ZOB Bstg. D",
     "lat": 48.5940718,
@@ -25984,17 +26019,10 @@
     "type": "bus"
   },
   {
-    "id": "osm-7038799656",
-    "name": "Herrenberg ZOB Bstg. E",
-    "lat": 48.5941331,
-    "lon": 8.8641976,
-    "type": "bus"
-  },
-  {
     "id": "osm-9101584681",
     "name": "Herrenberg ZOB Bstg. E",
-    "lat": 48.5942012,
-    "lon": 8.8642614,
+    "lat": 48.594189,
+    "lon": 8.8642744,
     "type": "bus"
   },
   {
@@ -26002,13 +26030,6 @@
     "name": "Herrenberg ZOB Bstg. F",
     "lat": 48.5942951,
     "lon": 8.8645823,
-    "type": "bus"
-  },
-  {
-    "id": "osm-12802722281",
-    "name": "Herrenberg ZOB Bstg. X",
-    "lat": 48.593342,
-    "lon": 8.8624731,
     "type": "bus"
   },
   {
@@ -26026,38 +26047,24 @@
     "type": "bus"
   },
   {
-    "id": "osm-495458411",
-    "name": "Herrenberg ZOB Kalkofenstraße Bstg. 2",
-    "lat": 48.5942765,
-    "lon": 8.8612893,
+    "id": "osm-495458404",
+    "name": "Herrenberg ZOB Kalkofenstraße Bstg. 1",
+    "lat": 48.5943966,
+    "lon": 8.861624,
     "type": "bus"
   },
   {
-    "id": "osm-9667775272",
+    "id": "osm-495458411",
     "name": "Herrenberg ZOB Kalkofenstraße Bstg. 2",
-    "lat": 48.5943359,
-    "lon": 8.8612296,
+    "lat": 48.5942766,
+    "lon": 8.8612892,
     "type": "bus"
   },
   {
     "id": "osm-495458424",
     "name": "Herrenberg ZOB Kalkofenstraße Bstg. 3",
-    "lat": 48.5941814,
-    "lon": 8.8610235,
-    "type": "bus"
-  },
-  {
-    "id": "osm-9664254476",
-    "name": "Herrenberg ZOB Kalkofenstraße Bstg. 3",
-    "lat": 48.5942324,
-    "lon": 8.8609534,
-    "type": "bus"
-  },
-  {
-    "id": "osm-495458404",
-    "name": "Herrenberg ZOB Kalkofenstraße Steig 1",
-    "lat": 48.5943967,
-    "lon": 8.8616239,
+    "lat": 48.5941813,
+    "lon": 8.8610236,
     "type": "bus"
   },
   {
@@ -27003,20 +27010,6 @@
     "name": "Hirsch",
     "lat": 48.7341965,
     "lon": 8.6618811,
-    "type": "bus"
-  },
-  {
-    "id": "osm-316882376",
-    "name": "Hirschbrücke",
-    "lat": 48.8465661,
-    "lon": 8.5878144,
-    "type": "bus"
-  },
-  {
-    "id": "osm-316882377",
-    "name": "Hirschbrücke",
-    "lat": 48.8467006,
-    "lon": 8.5875005,
     "type": "bus"
   },
   {
@@ -28023,8 +28016,8 @@
   {
     "id": "osm-8688854781",
     "name": "Höllhäuserweg",
-    "lat": 48.7392183,
-    "lon": 8.2579248,
+    "lat": 48.7392157,
+    "lon": 8.2579043,
     "type": "bus"
   },
   {
@@ -30886,15 +30879,15 @@
   {
     "id": "osm-3700694139",
     "name": "Karlsdorf Kirche",
-    "lat": 49.1363088,
-    "lon": 8.5374661,
+    "lat": 49.136258,
+    "lon": 8.5377662,
     "type": "bus"
   },
   {
     "id": "osm-3700694141",
     "name": "Karlsdorf Kirche",
-    "lat": 49.136392,
-    "lon": 8.5377229,
+    "lat": 49.136408,
+    "lon": 8.537394,
     "type": "bus"
   },
   {
@@ -30961,13 +30954,6 @@
     "type": "train"
   },
   {
-    "id": "osm-2827402189",
-    "name": "Karlsruhe Hagsfeld",
-    "lat": 49.0262453,
-    "lon": 8.4537121,
-    "type": "train"
-  },
-  {
     "id": "osm-2574283615",
     "name": "Karlsruhe Hauptbahnhof",
     "lat": 48.9936164,
@@ -31000,6 +30986,13 @@
     "name": "Karlsruhe-Durlach",
     "lat": 49.0020956,
     "lon": 8.4622543,
+    "type": "train"
+  },
+  {
+    "id": "osm-2827402189",
+    "name": "Karlsruhe-Hagsfeld",
+    "lat": 49.0262453,
+    "lon": 8.4537121,
     "type": "train"
   },
   {
@@ -31173,8 +31166,8 @@
   {
     "id": "osm-9195720917",
     "name": "Kayh Herrenberger Straße",
-    "lat": 48.5759425,
-    "lon": 8.9157966,
+    "lat": 48.5759669,
+    "lon": 8.9158151,
     "type": "bus"
   },
   {
@@ -33014,8 +33007,8 @@
   {
     "id": "osm-1474216993",
     "name": "Knittlinger Straße",
-    "lat": 48.9780382,
-    "lon": 8.8588623,
+    "lat": 48.9780355,
+    "lon": 8.8588603,
     "type": "bus"
   },
   {
@@ -34286,6 +34279,20 @@
     "type": "train"
   },
   {
+    "id": "osm-14516173602",
+    "name": "Landau Polizei",
+    "lat": 49.1941486,
+    "lon": 8.1254294,
+    "type": "bus"
+  },
+  {
+    "id": "osm-14516173603",
+    "name": "Landau Polizei",
+    "lat": 49.1939404,
+    "lon": 8.1252687,
+    "type": "bus"
+  },
+  {
     "id": "osm-411244798",
     "name": "Landau, Abzw. Dörrenbergstraße",
     "lat": 49.1853164,
@@ -35128,15 +35135,15 @@
   {
     "id": "osm-633786279",
     "name": "Landgrabenstraße",
-    "lat": 48.9886416,
-    "lon": 8.3778168,
+    "lat": 48.988639,
+    "lon": 8.3777309,
     "type": "bus"
   },
   {
     "id": "osm-633786282",
     "name": "Landgrabenstraße",
-    "lat": 48.988655,
-    "lon": 8.377375,
+    "lat": 48.9886403,
+    "lon": 8.3774258,
     "type": "bus"
   },
   {
@@ -36547,6 +36554,13 @@
     "type": "bus"
   },
   {
+    "id": "osm-14496531528",
+    "name": "Lichtenau Gewerbegebiet",
+    "lat": 48.7209375,
+    "lon": 7.9956254,
+    "type": "bus"
+  },
+  {
     "id": "osm-418787043",
     "name": "Lichtenau Hirsch",
     "lat": 48.7247777,
@@ -36584,8 +36598,8 @@
   {
     "id": "osm-3951874072",
     "name": "Lichtental",
-    "lat": 48.7426081,
-    "lon": 8.2640904,
+    "lat": 48.74259,
+    "lon": 8.264042,
     "type": "bus"
   },
   {
@@ -36724,15 +36738,15 @@
   {
     "id": "osm-9248688155",
     "name": "Liebelsberg Rathaus",
-    "lat": 48.6728255,
-    "lon": 8.6812793,
+    "lat": 48.6728897,
+    "lon": 8.6815377,
     "type": "bus"
   },
   {
     "id": "osm-9248688157",
     "name": "Liebelsberg Rathaus",
-    "lat": 48.6727687,
-    "lon": 8.6813056,
+    "lat": 48.6727767,
+    "lon": 8.6814439,
     "type": "bus"
   },
   {
@@ -39319,6 +39333,13 @@
     "type": "bus"
   },
   {
+    "id": "osm-14485948566",
+    "name": "Mercedes-Benz Werk",
+    "lat": 48.839203,
+    "lon": 8.2547195,
+    "type": "bus"
+  },
+  {
     "id": "osm-2943153662",
     "name": "Merian GS",
     "lat": 49.2873781,
@@ -40096,24 +40117,10 @@
     "type": "bus"
   },
   {
-    "id": "osm-8565461692",
-    "name": "Mönchberg Schule",
-    "lat": 48.581668,
-    "lon": 8.9163502,
-    "type": "bus"
-  },
-  {
     "id": "osm-9195643614",
     "name": "Mönchberg Schule",
     "lat": 48.581686,
     "lon": 8.9163244,
-    "type": "bus"
-  },
-  {
-    "id": "osm-336516482",
-    "name": "Mönchberg Weingartenstraße",
-    "lat": 48.5829537,
-    "lon": 8.9117844,
     "type": "bus"
   },
   {
@@ -41932,15 +41939,15 @@
   {
     "id": "osm-25242285",
     "name": "Neue Anlage Straße",
-    "lat": 48.9906065,
-    "lon": 8.3848586,
+    "lat": 48.9906238,
+    "lon": 8.3848498,
     "type": "bus"
   },
   {
     "id": "osm-25242286",
     "name": "Neue Anlage Straße",
-    "lat": 48.9905427,
-    "lon": 8.3846908,
+    "lat": 48.9905502,
+    "lon": 8.3847057,
     "type": "bus"
   },
   {
@@ -44058,10 +44065,17 @@
     "type": "bus"
   },
   {
+    "id": "osm-681690211",
+    "name": "Oberweier Alte Schule",
+    "lat": 48.7008323,
+    "lon": 8.1096836,
+    "type": "bus"
+  },
+  {
     "id": "osm-683128860",
     "name": "Oberweier Alte Schule",
-    "lat": 48.700739,
-    "lon": 8.1096521,
+    "lat": 48.7008532,
+    "lon": 8.1094724,
     "type": "bus"
   },
   {
@@ -44076,13 +44090,6 @@
     "name": "Oberweier Am Haberacker",
     "lat": 48.9146673,
     "lon": 8.3765964,
-    "type": "bus"
-  },
-  {
-    "id": "osm-681690211",
-    "name": "Oberweier Kapelle",
-    "lat": 48.7008288,
-    "lon": 8.1097855,
     "type": "bus"
   },
   {
@@ -44842,6 +44849,13 @@
     "type": "bus"
   },
   {
+    "id": "osm-349180194",
+    "name": "öschelbronner kirche",
+    "lat": 48.9060018,
+    "lon": 8.8145106,
+    "type": "bus"
+  },
+  {
     "id": "osm-8476403887",
     "name": "Öschelbronner Straße",
     "lat": 48.9360831,
@@ -45229,8 +45243,8 @@
   {
     "id": "osm-1027895654",
     "name": "Ottenhöfen Bahnhof",
-    "lat": 48.5667899,
-    "lon": 8.1511929,
+    "lat": 48.566828,
+    "lon": 8.1513548,
     "type": "bus"
   },
   {
@@ -45544,8 +45558,8 @@
   {
     "id": "osm-242304524",
     "name": "Otto-Flake-Straße",
-    "lat": 48.7666652,
-    "lon": 8.2302552,
+    "lat": 48.7665866,
+    "lon": 8.2303179,
     "type": "bus"
   },
   {
@@ -46083,8 +46097,8 @@
   {
     "id": "osm-25508851",
     "name": "Pfefferäcker",
-    "lat": 48.9524534,
-    "lon": 8.5039375,
+    "lat": 48.952429,
+    "lon": 8.5039708,
     "type": "bus"
   },
   {
@@ -47510,7 +47524,7 @@
   },
   {
     "id": "osm-415228819",
-    "name": "Ranschbach, Weinatraße",
+    "name": "Ranschbach, Weinstraße",
     "lat": 49.1963491,
     "lon": 8.0292181,
     "type": "bus"
@@ -48274,8 +48288,8 @@
   {
     "id": "osm-563665287",
     "name": "Rastatt, Tulla-Gymnasium",
-    "lat": 48.8659701,
-    "lon": 8.2172197,
+    "lat": 48.8656184,
+    "lon": 8.2159516,
     "type": "bus"
   },
   {
@@ -48715,15 +48729,15 @@
   {
     "id": "osm-287230100",
     "name": "Rauenberg Kirche",
-    "lat": 49.267315,
-    "lon": 8.7037525,
+    "lat": 49.2672864,
+    "lon": 8.7037085,
     "type": "bus"
   },
   {
     "id": "osm-287230101",
     "name": "Rauenberg Kirche",
-    "lat": 49.2669413,
-    "lon": 8.7040817,
+    "lat": 49.2669912,
+    "lon": 8.7039838,
     "type": "bus"
   },
   {
@@ -50066,7 +50080,7 @@
   {
     "id": "osm-8476348445",
     "name": "Richard-Woerner-Straße",
-    "lat": 48.9424225,
+    "lat": 48.9424166,
     "lon": 8.8347505,
     "type": "bus"
   },
@@ -50430,8 +50444,8 @@
   {
     "id": "osm-1360182430",
     "name": "Robertsau Chasseurs",
-    "lat": 48.6234797,
-    "lon": 7.7865047,
+    "lat": 48.6234868,
+    "lon": 7.7864635,
     "type": "bus"
   },
   {
@@ -52955,10 +52969,10 @@
     "type": "bus"
   },
   {
-    "id": "osm-287072905",
+    "id": "osm-13164567919",
     "name": "Schießtäle",
-    "lat": 48.5952061,
-    "lon": 8.8613992,
+    "lat": 48.5952228,
+    "lon": 8.8614443,
     "type": "bus"
   },
   {
@@ -57689,8 +57703,8 @@
   {
     "id": "osm-9149461981",
     "name": "Steinbach Alte Landstraße",
-    "lat": 48.7327586,
-    "lon": 8.1647698,
+    "lat": 48.7329711,
+    "lon": 8.1649963,
     "type": "bus"
   },
   {
@@ -59423,13 +59437,6 @@
     "type": "tram"
   },
   {
-    "id": "osm-3112425588",
-    "name": "Tolnaplatz",
-    "lat": 49.0602726,
-    "lon": 8.469371,
-    "type": "tram"
-  },
-  {
     "id": "osm-1873079632",
     "name": "Tonwerk",
     "lat": 49.2685957,
@@ -59962,13 +59969,6 @@
     "type": "bus"
   },
   {
-    "id": "osm-349180194",
-    "name": "Unbekannte Haltestelle",
-    "lat": 48.9060018,
-    "lon": 8.8145106,
-    "type": "bus"
-  },
-  {
     "id": "osm-349180207",
     "name": "Unbekannte Haltestelle",
     "lat": 48.9060133,
@@ -60025,20 +60025,6 @@
     "type": "bus"
   },
   {
-    "id": "osm-949819810",
-    "name": "Unbekannte Haltestelle",
-    "lat": 48.5941372,
-    "lon": 8.8637647,
-    "type": "bus"
-  },
-  {
-    "id": "osm-952054491",
-    "name": "Unbekannte Haltestelle",
-    "lat": 48.5943817,
-    "lon": 8.8644748,
-    "type": "bus"
-  },
-  {
     "id": "osm-999281715",
     "name": "Unbekannte Haltestelle",
     "lat": 48.9246757,
@@ -60085,20 +60071,6 @@
     "name": "Unbekannte Haltestelle",
     "lat": 48.9528945,
     "lon": 8.8786925,
-    "type": "bus"
-  },
-  {
-    "id": "osm-1590483513",
-    "name": "Unbekannte Haltestelle",
-    "lat": 48.9563702,
-    "lon": 8.7091102,
-    "type": "bus"
-  },
-  {
-    "id": "osm-1590483529",
-    "name": "Unbekannte Haltestelle",
-    "lat": 48.9561859,
-    "lon": 8.708503,
     "type": "bus"
   },
   {
@@ -60536,13 +60508,6 @@
     "type": "bus"
   },
   {
-    "id": "osm-9626863404",
-    "name": "Unbekannte Haltestelle",
-    "lat": 48.5942593,
-    "lon": 8.8641202,
-    "type": "bus"
-  },
-  {
     "id": "osm-9872870832",
     "name": "Unbekannte Haltestelle",
     "lat": 49.0994116,
@@ -60708,6 +60673,27 @@
     "name": "Unbekannte Haltestelle",
     "lat": 48.7693648,
     "lon": 8.5861955,
+    "type": "bus"
+  },
+  {
+    "id": "osm-14516396418",
+    "name": "Unbekannte Haltestelle",
+    "lat": 49.0075668,
+    "lon": 8.3334269,
+    "type": "bus"
+  },
+  {
+    "id": "osm-14520249272",
+    "name": "Unbekannte Haltestelle",
+    "lat": 48.8502088,
+    "lon": 8.5885379,
+    "type": "bus"
+  },
+  {
+    "id": "osm-14520249273",
+    "name": "Unbekannte Haltestelle",
+    "lat": 48.8502388,
+    "lon": 8.5883072,
     "type": "bus"
   },
   {
@@ -62393,8 +62379,8 @@
   {
     "id": "osm-1820398764",
     "name": "Waldenserkirche",
-    "lat": 49.0469831,
-    "lon": 8.3709418,
+    "lat": 49.0469798,
+    "lon": 8.3709508,
     "type": "bus"
   },
   {
@@ -64682,15 +64668,15 @@
   {
     "id": "osm-622368298",
     "name": "Wiesloch-Walldorf Bahnhof (Steig West)",
-    "lat": 49.2910705,
-    "lon": 8.6637815,
+    "lat": 49.2910648,
+    "lon": 8.6637882,
     "type": "bus"
   },
   {
     "id": "osm-7589548038",
     "name": "Wiesloch-Walldorf Bahnhof (Steig West)",
-    "lat": 49.2913226,
-    "lon": 8.663885,
+    "lat": 49.2913808,
+    "lon": 8.6639226,
     "type": "bus"
   },
   {
@@ -65249,8 +65235,8 @@
   {
     "id": "osm-309485278",
     "name": "Winden Schulhof",
-    "lat": 48.7662538,
-    "lon": 8.1831857,
+    "lat": 48.7662426,
+    "lon": 8.1829286,
     "type": "bus"
   },
   {
@@ -65363,13 +65349,6 @@
     "name": "Winston Churchill",
     "lat": 48.5740452,
     "lon": 7.7668535,
-    "type": "bus"
-  },
-  {
-    "id": "osm-13948007300",
-    "name": "Winston Churchill",
-    "lat": 48.5737443,
-    "lon": 7.7670011,
     "type": "bus"
   },
   {
@@ -65702,6 +65681,13 @@
     "type": "tram"
   },
   {
+    "id": "osm-8632089436",
+    "name": "Wörth (Rhein) Bürgerpark",
+    "lat": 49.0508729,
+    "lon": 8.2538849,
+    "type": "tram"
+  },
+  {
     "id": "osm-338095830",
     "name": "Wörth Mozartstraße",
     "lat": 49.0550804,
@@ -65854,13 +65840,6 @@
     "lat": 49.0485828,
     "lon": 8.2575659,
     "type": "bus"
-  },
-  {
-    "id": "osm-8632089436",
-    "name": "Wörth(Rhein) Bürgerpark",
-    "lat": 49.0508729,
-    "lon": 8.2538849,
-    "type": "tram"
   },
   {
     "id": "osm-1411389157",
